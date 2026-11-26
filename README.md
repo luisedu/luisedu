@@ -19,6 +19,7 @@ I build vision models end to end: research, training, and deployment on constrai
 | Project | What it shows |
 |---|---|
 | [ct-segmentation-notes](https://github.com/awangenh/Segmentation-of-Microfossils-in-Carbonatic-Rocks) | Write-up and public-data reproduction of my PhD segmentation approach |
+| [job-hunt-skill](https://github.com/luisedu/job-hunt-skill) | Open-source Claude Code plugin for an honest job search, built AI-assisted: board scanning, eligibility and net-pay estimates, ATS checks. Python stdlib, 117 tests, CI with security scanning |
 
 ## Publications
 **Journal articles**
